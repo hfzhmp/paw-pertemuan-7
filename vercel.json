@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/tugas/tugas3/:path*",
+      "destination": "/:path*"
+    },
+    {
+      "source": "/tugas/tugas3",
+      "destination": "/index.html"
+    }
+  ]
+}
